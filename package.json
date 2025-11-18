@@ -1,5 +1,5 @@
 {
-  "name": "@kevinwatt/mcp-webhook",
+  "name": "@iflow-mcp/mcp-webhook",
   "version": "0.2.2",
   "description": "Generic Webhook MCP Server",
   "type": "module",
